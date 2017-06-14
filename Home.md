@@ -1,3 +1,1 @@
-ESG publisher reference pages
-
-
+Documentation: http://esgf.github.io/esg-publisher/
