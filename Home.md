@@ -1,1 +1,1 @@
-Documentation: http://esgf.github.io/esg-publisher/
+Documentation: http://esg-publisher.readthedocs.org/
